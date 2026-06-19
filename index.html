@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kurzy</title>
+
+<style>
+    table {
+        border-collapse: collapse;
+        width: 800px;
+        margin: 20px auto;
+        font-family: Georgia, serif;
+    }
+
+    th, td {
+        border: 1px solid #999;
+        padding: 15px;
+        text-align: left;
+    }
+
+    thead th {
+        background-color: #a32020;
+        color: white;
+    }
+
+    thead th:first-child {
+        background-color: black;
+    }
+
+    tbody td {
+        background-color: #e8e8e8;
+    }
+
+    tbody td:first-child {
+        background-color: #a32020;
+        color: white;
+        font-weight: bold;
+    }
+
+    tfoot td:first-child {
+        background-color: #a32020;
+        color: white;
+        font-weight: bold;
+    }
+
+    tfoot td:last-child {
+        background-color: black;
+        color: white;
+        text-align: center;
+        font-style: italic;
+    }
+</style>
+</head>
+
+<body>
+
+<table>
+    <thead>
+        <tr>
+            <th scope="col">Websites</th>
+            <th scope="col">Certification</th>
+            <th scope="col">Tuition</th>
+            <th scope="col">Top Courses</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Freecode Camp</td>
+            <td>Yes</td>
+            <td>Free</td>
+            <td>Web Development and Design</td>
+        </tr>
+
+        <tr>
+            <td>Udemy</td>
+            <td>Yes</td>
+            <td>Paid</td>
+            <td>Python and Machine Learning</td>
+        </tr>
+
+        <tr>
+            <td>Coursera</td>
+            <td>Yes</td>
+            <td>Free and Paid</td>
+            <td>IoT and AI</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td>Total Courses</td>
+            <td colspan="3">
+                What are you waiting for? Get Started now for free
+            </td>
+        </tr>
+    </tfoot>
+</table>
+
+</body>
+</html>
